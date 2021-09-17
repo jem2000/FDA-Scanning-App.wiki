@@ -1,0 +1,1 @@
+We chose to include a loading screen in our code to allow the app to have time to load properly.
