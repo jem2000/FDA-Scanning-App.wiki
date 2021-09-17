@@ -1,0 +1,1 @@
+We chose to use React Native with Expo Go instead of Flutter because of XYZ
