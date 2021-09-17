@@ -1,9 +1,9 @@
 ## Sketches and Photos
 
-![](./images/Loading_Screen_Screenshot.png)
+![](.FDA-Scanning-App/images/Loading_Screen_Screenshot.png)
 
 Loading Screen:
-![Loading Screen Image](./images/Loading_Screen_Screenshot.png)
+![Loading Screen Image](.FDA-Scanning-App/images/Loading_Screen_Screenshot.png)
 
 Sign Up Screen:
 ![Sign Up Screen Image](./images/Sign_Up-Screenshot.png)
