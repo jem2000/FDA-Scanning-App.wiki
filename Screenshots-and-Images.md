@@ -1,5 +1,7 @@
 ## Sketches and Photos
 
+![](./images/Loading_Screen_Screenshot.png)
+
 Loading Screen:
 ![Loading Screen Image](./images/Loading_Screen_Screenshot.png)
 
