@@ -3,7 +3,7 @@
 # Authors
 Justin Lam & Justin Melville
 
-## Team Name
+### Team Name
 Justin Squared
 
 # Summary
